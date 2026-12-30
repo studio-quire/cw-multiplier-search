@@ -1,0 +1,408 @@
+285 7 M=12 FOUND all=24 proper=0 dead=0 leaves=1818685 secs=0.03 | 3:2 5:1 15:3 19:6 57:29 95:3 285:2 ; +0 -5 -10 -15 +20 +30 -35 +40 +45 +50 +55 +60 +65 -70 -75 -80 +90 +100 -105 +110 -115 -120 +125 +130 +135 +140 +145 +155 +160 -165 +170 -180 +185 +200 -205 +210 -215 -220 +230 -235 -240 -245 +250 -255 +260 +265 -270 -275 +280 ; +0 -5 -10 +20 +25 +30 -35 -40 +45 +50 +55 -60 +65 -70 -75 +80 +85 -90 +100 -110 +115 -120 +125 +130 -135 +140 +150 +155 +170 +175 -180 +185 +195 -200 -205 +210 +215 +220 +225 +230 +235 -240 -245 -250 -255 -260 -270 +275 -280
+348 7 M=14 FOUND all=8 proper=0 dead=0 leaves=5640 secs=0.01 | 2:1 3:2 4:1 6:5 12:8 29:3 58:4 87:6 116:4 174:6 348:2 ; -4 -12 +24 -28 +32 +36 +40 -64 -80 -84 -92 +96 -100 +104 +120 +132 +144 +148 +164 +168 +176 +180 +188 -192 -196 +204 -208 -212 +216 +220 +224 +228 -236 -240 +252 -260 +272 -276 +280 -288 +292 -296 -300 +304 +312 +324 -328 -332 +340 ; -4 +8 -24 -28 -36 +44 +48 +56 +60 -64 +68 +72 +76 -80 -92 +96 -100 +108 +120 +124 +128 -132 +144 +156 +160 -168 +172 +180 +184 -196 +200 -204 -208 -212 +216 -228 -236 +244 -252 -260 +264 -296 +308 +312 +316 +324 -328 -332 +336
+522 7 M=21 FOUND all=8 proper=0 dead=0 leaves=8904 secs=0.02 | 2:1 3:2 6:5 9:5 18:14 29:3 58:5 87:7 174:8 261:4 522:2 ; -6 -18 +36 -42 +48 +54 +60 -96 -120 -126 -138 +144 -150 +156 +180 +198 +216 +222 +246 +252 +264 +270 +282 -288 -294 +306 -312 -318 +324 +330 +336 +342 -354 -360 +378 -390 +408 -414 +420 -432 +438 -444 -450 +456 +468 +486 -492 -498 +510 ; -6 +12 -36 -42 -54 +66 +72 +84 +90 -96 +102 +108 +114 -120 -138 +144 -150 +162 +180 +186 +192 -198 +216 +234 +240 -252 +258 +270 +276 -294 +300 -306 -312 -318 +324 -342 -354 +366 -378 -390 +396 -444 +462 +468 +474 +486 -492 -498 +504
+627 7 M=30 FOUND all=24 proper=0 dead=0 leaves=1821926 secs=0.03 | 3:2 11:1 19:6 33:2 57:31 209:3 627:2 ; +0 -11 -22 -33 +44 +66 -77 +88 +99 +110 +121 +132 +143 -154 -165 -176 +198 +220 -231 +242 -253 -264 +275 +286 +297 +308 +319 +341 +352 -363 +374 -396 +407 +440 -451 +462 -473 -484 +506 -517 -528 -539 +550 -561 +572 +583 -594 -605 +616 ; +0 -11 -22 +44 +55 +66 -77 -88 +99 +110 +121 -132 +143 -154 -165 +176 +187 -198 +220 -242 +253 -264 +275 +286 -297 +308 +330 +341 +374 +385 -396 +407 +429 -440 -451 +462 +473 +484 +495 +506 +517 -528 -539 -550 -561 -572 -594 +605 -616
+660 7 M=20 NONE all=0 proper=0 dead=110 leaves=4276 secs=0.01 | 2:1 3:2 4:1 5:1 6:5 10:1 11:1 12:8 15:3 20:1 22:1 30:6 33:2 44:1 55:1 60:9 66:5 110:0
+741 7 M=12 FOUND all=24 proper=0 dead=0 leaves=1821944 secs=0.05 | 3:2 13:1 19:6 39:2 57:31 247:3 741:2 ; +0 -13 -26 -39 +52 +78 -91 +104 +117 +130 +143 +156 +169 -182 -195 -208 +234 +260 -273 +286 -299 -312 +325 +338 +351 +364 +377 +403 +416 -429 +442 -468 +481 +520 -533 +546 -559 -572 +598 -611 -624 -637 +650 -663 +676 +689 -702 -715 +728 ; +0 -13 -26 +52 +65 +78 -91 -104 +117 +130 +143 -156 +169 -182 -195 +208 +221 -234 +260 -286 +299 -312 +325 +338 -351 +364 +390 +403 +442 +455 -468 +481 +507 -520 -533 +546 +559 +572 +585 +598 +611 -624 -637 -650 -663 -676 -702 +715 -728
+870 7 M=28 FOUND all=8 proper=0 dead=0 leaves=6562 secs=0.02 | 2:1 3:2 5:1 6:5 10:1 15:3 29:3 30:6 58:5 87:8 145:2 174:11 290:4 435:4 870:2 ; -10 -30 +60 -70 +80 +90 +100 -160 -200 -210 -230 +240 -250 +260 +300 +330 +360 +370 +410 +420 +440 +450 +470 -480 -490 +510 -520 -530 +540 +550 +560 +570 -590 -600 +630 -650 +680 -690 +700 -720 +730 -740 -750 +760 +780 +810 -820 -830 +850 ; -10 +20 -60 -70 -90 +110 +120 +140 +150 -160 +170 +180 +190 -200 -230 +240 -250 +270 +300 +310 +320 -330 +360 +390 +400 -420 +430 +450 +460 -490 +500 -510 -520 -530 +540 -570 -590 +610 -630 -650 +660 -740 +770 +780 +790 +810 -820 -830 +840
+880 7 M=20 NONE all=0 proper=0 dead=220 leaves=12312 secs=0.00 | 2:1 4:1 5:1 8:1 10:1 11:1 16:3 20:1 22:1 40:2 44:1 55:1 80:4 88:1 110:1 176:2 220:0
+888 7 M=18 NONE all=0 proper=0 dead=888 leaves=7203 secs=0.04 | 2:1 3:2 4:1 6:5 8:1 12:8 24:19 37:3 74:5 111:5 148:4 222:6 296:4 444:5 888:0
+208 9 M=12 NONE all=0 proper=0 dead=208 leaves=32245 secs=0.03 | 2:1 4:1 8:3 13:7 16:8 26:31 52:34 104:6 208:0
+455 9 M=12 FOUND all=24 proper=0 dead=0 leaves=218325 secs=0.03 | 5:1 7:1 13:7 35:2 65:6 91:19 455:2 ; -5 -10 -15 -20 -25 -30 +35 +40 -45 +50 +55 -60 +65 -75 -80 -85 -90 +95 -100 +105 -110 +120 +130 -135 +140 +145 +150 -155 -160 +165 +170 -180 -185 +195 +200 -205 -220 -225 +230 +235 -240 +245 +250 -255 +260 -265 -270 +275 +280 +285 +290 +295 -300 -305 -310 +315 +320 +325 -330 +335 -340 +350 -355 +360 -365 +370 +380 +385 +390 +395 +400 -405 +410 +415 +420 -425 +430 +435 +440 -445 +450 ; -5 -10 -15 -20 +25 -30 +35 -40 -45 +50 -55 -60 -65 +70 +75 -85 -90 +95 -100 +105 +115 -120 +125 -130 -135 +140 +145 +150 -155 +160 -165 -170 +175 -180 -185 +190 -195 +200 +205 +210 +215 +220 +225 +230 +235 +250 -255 -260 -270 +275 +285 +290 +295 -300 -305 -310 +315 +320 -325 +335 +345 +350 -355 -360 -365 +370 +375 +380 -390 +395 +400 -405 +410 +415 +420 -425 +430 +435 +440 -445 +450
+671 9 M=10 NONE all=0 proper=0 dead=671 leaves=6 secs=0.01 | 11:3 61:1 671:0
+847 9 M=30 TOOBIG all=0 proper=0 dead=0 leaves=10 secs=0.00 | 7:1 11:3 77:3 121:too-big(6414084791)
+650 11 M=60 NONE all=0 proper=0 dead=130 leaves=286324 secs=0.04 | 2:1 5:3 10:21 13:1 25:3 26:1 50:21 65:2 130:0
+765 11 M=48 NONE all=0 proper=0 dead=153 leaves=1515 secs=0.01 | 3:1 5:3 9:1 15:11 17:1 45:11 51:1 85:2 153:0
+850 11 M=80 NONE all=0 proper=0 dead=170 leaves=286324 secs=0.04 | 2:1 5:3 10:21 17:1 25:3 34:1 50:21 85:2 170:0
+975 11 M=60 NONE all=0 proper=0 dead=325 leaves=6228 secs=0.02 | 3:1 5:3 13:1 15:11 25:3 39:1 65:3 75:11 195:2 325:0
+270 13 M=36 NONE all=0 proper=0 dead=54 leaves=1649 secs=0.02 | 2:1 3:2 5:1 6:5 9:5 10:1 15:3 18:14 27:3 30:4 45:4 54:0
+483 13 M=22 NONE all=0 proper=0 dead=69 leaves=967218 secs=0.02 | 3:2 7:1 21:9 23:1 69:0
+690 13 M=44 NONE all=0 proper=0 dead=69 leaves=612 secs=0.01 | 2:1 3:2 5:1 6:5 10:1 15:3 23:1 30:6 46:1 69:0
+704 13 M=80 NONE all=0 proper=0 dead=176 leaves=270 secs=0.01 | 2:1 4:2 8:5 11:1 16:5 22:1 32:5 44:2 64:4 88:3 176:0
+760 13 M=36 NONE all=0 proper=0 dead=95 leaves=5390 secs=0.01 | 2:1 4:2 5:1 8:5 10:1 19:1 20:3 38:1 40:16 76:1 95:0
+810 13 M=108 NONE all=0 proper=0 dead=162 leaves=10746 secs=0.04 | 2:1 3:2 5:1 6:5 9:5 10:1 15:3 18:14 27:5 30:6 45:13 54:14 81:3 90:24 135:4 162:0
+920 13 M=44 NONE all=0 proper=0 dead=115 leaves=5557 secs=0.01 | 2:1 4:2 5:1 8:5 10:1 20:3 23:1 40:16 46:1 92:1 115:0
+969 13 M=36 NONE all=0 proper=0 dead=323 leaves=1482444 secs=0.02 | 3:2 17:1 19:1 51:4 57:2 323:0
+465 16 M=20 NONE all=0 proper=0 dead=155 leaves=18240 secs=0.04 | 3:1 5:1 15:3 31:14 93:26 155:0
+774 17 M=42 NONE all=0 proper=0 dead=258 leaves=4966 secs=0.02 | 2:1 3:1 6:1 9:1 18:1 43:2 86:1 129:1 258:0
+620 19 M=30 NONE all=0 proper=0 dead=62 leaves=6914 secs=0.03 | 2:1 4:1 5:1 10:1 20:1 31:1 62:0
+203 6 M=42 NONE all=0 proper=0 dead=203 leaves=0 secs=0.00 | orbit-sizes
+221 6 M=6 NONE all=0 proper=0 dead=221 leaves=21698 secs=0.00 | 13:3 17:1 221:0
+235 6 M=92 NONE all=0 proper=0 dead=235 leaves=0 secs=0.00 | orbit-sizes
+239 6 M=119 NONE all=0 proper=0 dead=239 leaves=0 secs=0.00 | orbit-sizes
+245 6 M=42 NONE all=0 proper=0 dead=245 leaves=75 secs=0.00 | 5:1 7:2 35:2 49:1 245:0
+247 6 M=9 NONE all=0 proper=0 dead=247 leaves=66 secs=0.00 | 13:3 19:1 247:0
+253 6 M=55 NONE all=0 proper=0 dead=253 leaves=0 secs=0.00 | orbit-sizes
+263 6 M=131 NONE all=0 proper=0 dead=263 leaves=0 secs=0.00 | orbit-sizes
+287 6 M=12 NONE all=0 proper=0 dead=287 leaves=11344 secs=0.00 | 7:2 41:1 287:0
+295 6 M=58 NONE all=0 proper=0 dead=295 leaves=0 secs=0.00 | orbit-sizes
+299 6 M=33 NONE all=0 proper=0 dead=299 leaves=0 secs=0.00 | orbit-sizes
+311 6 M=155 NONE all=0 proper=0 dead=311 leaves=0 secs=0.00 | orbit-sizes
+319 6 M=70 NONE all=0 proper=0 dead=319 leaves=0 secs=0.00 | orbit-sizes
+323 6 M=36 NONE all=0 proper=0 dead=323 leaves=0 secs=0.00 | orbit-sizes
+329 6 M=69 NONE all=0 proper=0 dead=329 leaves=0 secs=0.00 | orbit-sizes
+355 6 M=140 NONE all=0 proper=0 dead=355 leaves=0 secs=0.00 | orbit-sizes
+359 6 M=179 NONE all=0 proper=0 dead=359 leaves=0 secs=0.00 | orbit-sizes
+371 6 M=78 NONE all=0 proper=0 dead=371 leaves=0 secs=0.00 | orbit-sizes
+383 6 M=191 NONE all=0 proper=0 dead=383 leaves=0 secs=0.00 | orbit-sizes
+385 6 M=30 NONE all=0 proper=0 dead=385 leaves=98 secs=0.00 | 5:1 7:2 11:2 35:2 55:2 77:3 385:0
+391 6 M=88 NONE all=0 proper=0 dead=391 leaves=0 secs=0.00 | orbit-sizes
+407 6 M=90 NONE all=0 proper=0 dead=407 leaves=0 secs=0.00 | orbit-sizes
+413 6 M=87 NONE all=0 proper=0 dead=413 leaves=0 secs=0.00 | orbit-sizes
+415 6 M=82 NONE all=0 proper=0 dead=415 leaves=0 secs=0.00 | orbit-sizes
+431 6 M=43 NONE all=0 proper=0 dead=431 leaves=0 secs=0.00 | orbit-sizes
+437 6 M=198 NONE all=0 proper=0 dead=437 leaves=0 secs=0.00 | orbit-sizes
+475 6 M=180 NONE all=0 proper=0 dead=475 leaves=0 secs=0.00 | orbit-sizes
+479 6 M=239 NONE all=0 proper=0 dead=479 leaves=0 secs=0.00 | orbit-sizes
+493 6 M=14 NONE all=0 proper=0 dead=493 leaves=21646 secs=0.00 | 17:1 29:1 493:0
+497 6 M=105 NONE all=0 proper=0 dead=497 leaves=0 secs=0.00 | orbit-sizes
+503 6 M=251 NONE all=0 proper=0 dead=503 leaves=0 secs=0.00 | orbit-sizes
+517 6 M=115 NONE all=0 proper=0 dead=517 leaves=0 secs=0.00 | orbit-sizes
+527 6 M=40 NONE all=0 proper=0 dead=527 leaves=308 secs=0.00 | 17:1 31:1 527:0
+535 6 M=106 NONE all=0 proper=0 dead=535 leaves=0 secs=0.00 | orbit-sizes
+539 6 M=105 NONE all=0 proper=0 dead=539 leaves=33 secs=0.00 | 7:2 11:2 49:2 77:4 539:0
+551 6 M=252 NONE all=0 proper=0 dead=551 leaves=0 secs=0.00 | orbit-sizes
+575 6 M=220 NONE all=0 proper=0 dead=575 leaves=7 secs=0.00 | 5:1 23:2 25:1 115:1 575:0
+581 6 M=123 NONE all=0 proper=0 dead=581 leaves=0 secs=0.00 | orbit-sizes
+583 6 M=130 NONE all=0 proper=0 dead=583 leaves=0 secs=0.00 | orbit-sizes
+599 6 M=299 NONE all=0 proper=0 dead=599 leaves=0 secs=0.00 | orbit-sizes
+605 6 M=10 NONE all=0 proper=0 dead=605 leaves=1446852 secs=0.02 | 5:1 11:2 55:2 121:1 605:0
+611 6 M=69 NONE all=0 proper=0 dead=611 leaves=0 secs=0.00 | orbit-sizes
+623 6 M=33 NONE all=0 proper=0 dead=623 leaves=0 secs=0.00 | orbit-sizes
+629 6 M=18 NONE all=0 proper=0 dead=629 leaves=21646 secs=0.00 | 17:1 37:1 629:0
+647 6 M=323 NONE all=0 proper=0 dead=647 leaves=0 secs=0.00 | orbit-sizes
+655 6 M=130 NONE all=0 proper=0 dead=655 leaves=0 secs=0.00 | orbit-sizes
+667 6 M=308 NONE all=0 proper=0 dead=667 leaves=0 secs=0.00 | orbit-sizes
+679 6 M=8 NONE all=0 proper=0 dead=679 leaves=0 secs=0.00 | orbit-sizes
+697 6 M=8 NONE all=0 proper=0 dead=697 leaves=0 secs=0.00 | orbit-sizes
+707 6 M=150 NONE all=0 proper=0 dead=707 leaves=0 secs=0.00 | orbit-sizes
+713 6 M=55 NONE all=0 proper=0 dead=713 leaves=310 secs=0.00 | 23:2 31:1 713:0
+719 6 M=359 NONE all=0 proper=0 dead=719 leaves=0 secs=0.00 | orbit-sizes
+731 6 M=28 NONE all=0 proper=0 dead=731 leaves=92 secs=0.00 | 17:1 43:1 731:0
+743 6 M=371 NONE all=0 proper=0 dead=743 leaves=0 secs=0.00 | orbit-sizes
+749 6 M=159 NONE all=0 proper=0 dead=749 leaves=0 secs=0.00 | orbit-sizes
+767 6 M=87 NONE all=0 proper=0 dead=767 leaves=0 secs=0.00 | orbit-sizes
+779 6 M=18 TOOBIG all=0 proper=0 dead=0 leaves=1 secs=0.00 | 19:1 41:too-big(5247755181)
+791 6 M=84 NONE all=0 proper=0 dead=791 leaves=0 secs=0.00 | orbit-sizes
+799 6 M=184 NONE all=0 proper=0 dead=799 leaves=0 secs=0.00 | orbit-sizes
+803 6 M=15 NONE all=0 proper=0 dead=803 leaves=3614862100 secs=54.99 | 11:2 73:1 803:0
+805 6 M=66 NONE all=0 proper=0 dead=805 leaves=82 secs=0.00 | 5:1 7:2 23:2 35:2 115:2 161:2 805:0
+833 6 M=168 NONE all=0 proper=0 dead=833 leaves=9 secs=0.00 | 7:2 17:1 49:2 119:2 833:0
+835 6 M=332 NONE all=0 proper=0 dead=835 leaves=0 secs=0.00 | orbit-sizes
+839 6 M=419 NONE all=0 proper=0 dead=839 leaves=0 secs=0.00 | orbit-sizes
+847 6 M=15 NONE all=0 proper=0 dead=847 leaves=1446918 secs=0.02 | 7:2 11:2 77:4 121:2 847:0
+851 6 M=198 NONE all=0 proper=0 dead=851 leaves=0 secs=0.00 | orbit-sizes
+863 6 M=431 NONE all=0 proper=0 dead=863 leaves=0 secs=0.00 | orbit-sizes
+869 6 M=195 NONE all=0 proper=0 dead=869 leaves=0 secs=0.00 | orbit-sizes
+871 6 M=11 NONE all=0 proper=0 dead=871 leaves=0 secs=0.00 | orbit-sizes
+875 6 M=150 NONE all=0 proper=0 dead=875 leaves=145 secs=0.00 | 5:1 7:2 25:1 35:2 125:1 175:1 875:0
+887 6 M=443 NONE all=0 proper=0 dead=887 leaves=0 secs=0.00 | orbit-sizes
+893 6 M=414 NONE all=0 proper=0 dead=893 leaves=0 secs=0.00 | orbit-sizes
+895 6 M=178 NONE all=0 proper=0 dead=895 leaves=0 secs=0.00 | orbit-sizes
+899 6 M=70 NONE all=0 proper=0 dead=899 leaves=0 secs=0.00 | orbit-sizes
+901 6 M=26 NONE all=0 proper=0 dead=901 leaves=21634 secs=0.00 | 17:1 53:1 901:0
+911 6 M=91 NONE all=0 proper=0 dead=911 leaves=0 secs=0.00 | orbit-sizes
+917 6 M=195 NONE all=0 proper=0 dead=917 leaves=0 secs=0.00 | orbit-sizes
+923 6 M=105 NONE all=0 proper=0 dead=923 leaves=0 secs=0.00 | orbit-sizes
+943 6 M=44 NONE all=0 proper=0 dead=943 leaves=11344 secs=0.00 | 23:2 41:1 943:0
+955 6 M=380 NONE all=0 proper=0 dead=955 leaves=0 secs=0.00 | orbit-sizes
+959 6 M=204 NONE all=0 proper=0 dead=959 leaves=0 secs=0.00 | orbit-sizes
+979 6 M=55 NONE all=0 proper=0 dead=979 leaves=0 secs=0.00 | orbit-sizes
+983 6 M=491 NONE all=0 proper=0 dead=983 leaves=0 secs=0.00 | orbit-sizes
+989 6 M=154 NONE all=0 proper=0 dead=989 leaves=0 secs=0.00 | orbit-sizes
+213 10 M=10 NONE all=0 proper=0 dead=213 leaves=41806022 secs=0.46 | 3:1 71:8 213:0
+237 10 M=78 NONE all=0 proper=0 dead=237 leaves=0 secs=0.00 | orbit-sizes
+239 10 M=119 NONE all=0 proper=0 dead=239 leaves=0 secs=0.00 | orbit-sizes
+253 10 M=55 NONE all=0 proper=0 dead=253 leaves=0 secs=0.00 | orbit-sizes
+271 10 M=27 NONE all=0 proper=0 dead=271 leaves=0 secs=0.00 | orbit-sizes
+299 10 M=22 NONE all=0 proper=0 dead=299 leaves=7997 secs=0.00 | 13:1 23:1 299:0
+303 10 M=25 NONE all=0 proper=0 dead=303 leaves=0 secs=0.00 | orbit-sizes
+311 10 M=155 NONE all=0 proper=0 dead=311 leaves=0 secs=0.00 | orbit-sizes
+319 10 M=70 NONE all=0 proper=0 dead=319 leaves=0 secs=0.00 | orbit-sizes
+323 10 M=36 NONE all=0 proper=0 dead=323 leaves=0 secs=0.00 | orbit-sizes
+351 10 M=12 NONE all=0 proper=0 dead=351 leaves=0 secs=0.00 | orbit-sizes
+359 10 M=179 NONE all=0 proper=0 dead=359 leaves=0 secs=0.00 | orbit-sizes
+391 10 M=88 NONE all=0 proper=0 dead=391 leaves=0 secs=0.00 | orbit-sizes
+407 10 M=90 NONE all=0 proper=0 dead=407 leaves=0 secs=0.00 | orbit-sizes
+413 10 M=87 NONE all=0 proper=0 dead=413 leaves=0 secs=0.00 | orbit-sizes
+431 10 M=43 NONE all=0 proper=0 dead=431 leaves=0 secs=0.00 | orbit-sizes
+437 10 M=99 NONE all=0 proper=0 dead=437 leaves=0 secs=0.00 | orbit-sizes
+439 10 M=73 NONE all=0 proper=0 dead=439 leaves=0 secs=0.00 | orbit-sizes
+447 10 M=37 NONE all=0 proper=0 dead=447 leaves=0 secs=0.00 | orbit-sizes
+453 10 M=30 NONE all=0 proper=0 dead=453 leaves=0 secs=0.00 | orbit-sizes
+479 10 M=239 NONE all=0 proper=0 dead=479 leaves=0 secs=0.00 | orbit-sizes
+517 10 M=115 NONE all=0 proper=0 dead=517 leaves=0 secs=0.00 | orbit-sizes
+543 10 M=15 NONE all=0 proper=0 dead=543 leaves=0 secs=0.00 | orbit-sizes
+551 10 M=126 NONE all=0 proper=0 dead=551 leaves=0 secs=0.00 | orbit-sizes
+559 10 M=28 NONE all=0 proper=0 dead=559 leaves=0 secs=0.00 | orbit-sizes
+573 10 M=38 NONE all=0 proper=0 dead=573 leaves=0 secs=0.00 | orbit-sizes
+583 10 M=130 NONE all=0 proper=0 dead=583 leaves=0 secs=0.00 | orbit-sizes
+597 10 M=66 NONE all=0 proper=0 dead=597 leaves=0 secs=0.00 | orbit-sizes
+599 10 M=299 NONE all=0 proper=0 dead=599 leaves=0 secs=0.00 | orbit-sizes
+611 10 M=46 NONE all=0 proper=0 dead=611 leaves=0 secs=0.00 | orbit-sizes
+629 10 M=18 NONE all=0 proper=0 dead=629 leaves=474350 secs=0.01 | 17:1 37:1 629:0
+707 10 M=75 NONE all=0 proper=0 dead=707 leaves=0 secs=0.00 | orbit-sizes
+711 10 M=78 NONE all=0 proper=0 dead=711 leaves=0 secs=0.00 | orbit-sizes
+717 10 M=238 NONE all=0 proper=0 dead=717 leaves=0 secs=0.00 | orbit-sizes
+719 10 M=359 NONE all=0 proper=0 dead=719 leaves=0 secs=0.00 | orbit-sizes
+731 10 M=28 NONE all=0 proper=0 dead=731 leaves=0 secs=0.00 | orbit-sizes
+751 10 M=375 NONE all=0 proper=0 dead=751 leaves=0 secs=0.00 | orbit-sizes
+759 10 M=55 NONE all=0 proper=0 dead=253 leaves=279 secs=0.00 | 3:1 11:2 23:1 33:3 69:1 253:0
+767 10 M=58 NONE all=0 proper=0 dead=767 leaves=0 secs=0.00 | orbit-sizes
+779 10 M=90 NONE all=0 proper=0 dead=779 leaves=0 secs=0.00 | orbit-sizes
+799 10 M=184 NONE all=0 proper=0 dead=799 leaves=0 secs=0.00 | orbit-sizes
+803 10 M=45 NONE all=0 proper=0 dead=803 leaves=4844 secs=0.00 | 11:2 73:1 803:0
+807 10 M=67 NONE all=0 proper=0 dead=807 leaves=0 secs=0.00 | orbit-sizes
+813 10 M=54 NONE all=0 proper=0 dead=813 leaves=0 secs=0.00 | orbit-sizes
+833 10 M=168 NONE all=0 proper=0 dead=833 leaves=16 secs=0.00 | 7:2 17:1 49:2 119:1 833:0
+839 10 M=419 NONE all=0 proper=0 dead=839 leaves=0 secs=0.00 | orbit-sizes
+851 10 M=198 NONE all=0 proper=0 dead=851 leaves=0 secs=0.00 | orbit-sizes
+861 10 M=30 NONE all=0 proper=0 dead=123 leaves=1594 secs=0.00 | 3:1 7:2 21:2 41:1 123:0
+869 10 M=195 NONE all=0 proper=0 dead=869 leaves=0 secs=0.00 | orbit-sizes
+871 10 M=44 NONE all=0 proper=0 dead=871 leaves=0 secs=0.00 | orbit-sizes
+893 10 M=207 NONE all=0 proper=0 dead=893 leaves=0 secs=0.00 | orbit-sizes
+901 10 M=26 NONE all=0 proper=0 dead=901 leaves=474346 secs=0.01 | 17:1 53:1 901:0
+909 10 M=75 NONE all=0 proper=0 dead=909 leaves=0 secs=0.00 | orbit-sizes
+911 10 M=91 NONE all=0 proper=0 dead=911 leaves=0 secs=0.00 | orbit-sizes
+917 10 M=195 NONE all=0 proper=0 dead=917 leaves=0 secs=0.00 | orbit-sizes
+919 10 M=153 NONE all=0 proper=0 dead=919 leaves=0 secs=0.00 | orbit-sizes
+931 10 M=63 NONE all=0 proper=0 dead=931 leaves=267134 secs=0.01 | 7:2 19:2 49:2 133:2 931:0
+933 10 M=310 NONE all=0 proper=0 dead=933 leaves=0 secs=0.00 | orbit-sizes
+943 10 M=110 NONE all=0 proper=0 dead=943 leaves=0 secs=0.00 | orbit-sizes
+957 10 M=35 NONE all=0 proper=0 dead=319 leaves=11041 secs=0.00 | 3:1 11:2 29:1 33:3 87:1 319:0
+969 10 M=36 NONE all=0 proper=0 dead=323 leaves=129369 secs=0.01 | 3:1 17:1 19:2 51:1 57:2 323:0
+973 10 M=23 NONE all=0 proper=0 dead=973 leaves=0 secs=0.00 | orbit-sizes
+979 10 M=55 NONE all=0 proper=0 dead=979 leaves=2860 secs=0.00 | 11:2 89:1 979:0
+991 10 M=495 NONE all=0 proper=0 dead=991 leaves=0 secs=0.00 | orbit-sizes
+999 10 M=36 NONE all=0 proper=0 dead=999 leaves=0 secs=0.00 | orbit-sizes
+161 12 M=33 NONE all=0 proper=0 dead=161 leaves=7 secs=0.00 | 7:3 23:1 161:0
+167 12 M=83 NONE all=0 proper=0 dead=167 leaves=0 secs=0.00 | orbit-sizes
+191 12 M=95 NONE all=0 proper=0 dead=191 leaves=0 secs=0.00 | orbit-sizes
+235 12 M=92 NONE all=0 proper=0 dead=235 leaves=0 secs=0.00 | orbit-sizes
+239 12 M=119 NONE all=0 proper=0 dead=239 leaves=0 secs=0.00 | orbit-sizes
+247 12 M=9 NONE all=0 proper=0 dead=247 leaves=274 secs=0.00 | 13:3 19:1 247:0
+253 12 M=55 NONE all=0 proper=0 dead=253 leaves=0 secs=0.00 | orbit-sizes
+263 12 M=131 NONE all=0 proper=0 dead=263 leaves=0 secs=0.00 | orbit-sizes
+299 12 M=33 NONE all=0 proper=0 dead=299 leaves=326 secs=0.00 | 13:3 23:3 299:0
+311 12 M=155 NONE all=0 proper=0 dead=311 leaves=0 secs=0.00 | orbit-sizes
+323 12 M=36 NONE all=0 proper=0 dead=323 leaves=0 secs=0.00 | orbit-sizes
+329 12 M=69 NONE all=0 proper=0 dead=329 leaves=0 secs=0.00 | orbit-sizes
+355 12 M=140 NONE all=0 proper=0 dead=355 leaves=0 secs=0.00 | orbit-sizes
+359 12 M=179 NONE all=0 proper=0 dead=359 leaves=0 secs=0.00 | orbit-sizes
+383 12 M=191 NONE all=0 proper=0 dead=383 leaves=0 secs=0.00 | orbit-sizes
+385 12 M=30 NONE all=0 proper=0 dead=385 leaves=1367 secs=0.01 | 5:1 7:3 11:2 35:4 55:1 77:2 385:0
+391 12 M=88 NONE all=0 proper=0 dead=391 leaves=0 secs=0.00 | orbit-sizes
+431 12 M=43 NONE all=0 proper=0 dead=431 leaves=0 secs=0.00 | orbit-sizes
+437 12 M=198 NONE all=0 proper=0 dead=437 leaves=0 secs=0.00 | orbit-sizes
+479 12 M=239 NONE all=0 proper=0 dead=479 leaves=0 secs=0.00 | orbit-sizes
+497 12 M=105 NONE all=0 proper=0 dead=497 leaves=0 secs=0.00 | orbit-sizes
+503 12 M=251 NONE all=0 proper=0 dead=503 leaves=0 secs=0.00 | orbit-sizes
+517 12 M=115 NONE all=0 proper=0 dead=517 leaves=0 secs=0.00 | orbit-sizes
+527 12 M=40 NONE all=0 proper=0 dead=527 leaves=0 secs=0.00 | orbit-sizes
+551 12 M=252 NONE all=0 proper=0 dead=551 leaves=0 secs=0.00 | orbit-sizes
+575 12 M=220 NONE all=0 proper=0 dead=575 leaves=0 secs=0.00 | orbit-sizes
+599 12 M=299 NONE all=0 proper=0 dead=599 leaves=0 secs=0.00 | orbit-sizes
+611 12 M=69 NONE all=0 proper=0 dead=611 leaves=0 secs=0.00 | orbit-sizes
+623 12 M=33 NONE all=0 proper=0 dead=89 leaves=6669 secs=0.00 | 7:3 89:0
+647 12 M=323 NONE all=0 proper=0 dead=647 leaves=0 secs=0.00 | orbit-sizes
+667 12 M=308 NONE all=0 proper=0 dead=667 leaves=0 secs=0.00 | orbit-sizes
+697 12 M=8 NONE all=0 proper=0 dead=697 leaves=0 secs=0.01 | orbit-sizes
+713 12 M=55 NONE all=0 proper=0 dead=713 leaves=0 secs=0.00 | orbit-sizes
+719 12 M=359 NONE all=0 proper=0 dead=719 leaves=0 secs=0.00 | orbit-sizes
+731 12 M=28 NONE all=0 proper=0 dead=731 leaves=0 secs=0.00 | orbit-sizes
+743 12 M=371 NONE all=0 proper=0 dead=743 leaves=0 secs=0.00 | orbit-sizes
+767 12 M=87 NONE all=0 proper=0 dead=767 leaves=0 secs=0.00 | orbit-sizes
+799 12 M=184 NONE all=0 proper=0 dead=799 leaves=0 secs=0.00 | orbit-sizes
+805 12 M=66 NONE all=0 proper=0 dead=805 leaves=1132 secs=0.01 | 5:1 7:3 23:3 35:5 115:2 161:2 805:0
+833 12 M=168 NONE all=0 proper=0 dead=833 leaves=49 secs=0.00 | 7:3 17:1 49:3 119:2 833:0
+835 12 M=332 NONE all=0 proper=0 dead=835 leaves=0 secs=0.00 | orbit-sizes
+839 12 M=419 NONE all=0 proper=0 dead=839 leaves=0 secs=0.00 | orbit-sizes
+851 12 M=198 NONE all=0 proper=0 dead=851 leaves=0 secs=0.00 | orbit-sizes
+863 12 M=431 NONE all=0 proper=0 dead=863 leaves=0 secs=0.00 | orbit-sizes
+869 12 M=195 NONE all=0 proper=0 dead=869 leaves=0 secs=0.00 | orbit-sizes
+887 12 M=443 NONE all=0 proper=0 dead=887 leaves=0 secs=0.00 | orbit-sizes
+893 12 M=414 NONE all=0 proper=0 dead=893 leaves=0 secs=0.00 | orbit-sizes
+899 12 M=70 NONE all=0 proper=0 dead=899 leaves=0 secs=0.00 | orbit-sizes
+901 12 M=26 NONE all=0 proper=0 dead=901 leaves=1371246 secs=0.02 | 17:1 53:1 901:0
+911 12 M=91 NONE all=0 proper=0 dead=911 leaves=0 secs=0.00 | orbit-sizes
+923 12 M=105 NONE all=0 proper=0 dead=923 leaves=0 secs=0.00 | orbit-sizes
+943 12 M=44 NONE all=0 proper=0 dead=943 leaves=0 secs=0.00 | orbit-sizes
+955 12 M=380 NONE all=0 proper=0 dead=955 leaves=0 secs=0.00 | orbit-sizes
+979 12 M=55 NONE all=0 proper=0 dead=89 leaves=6955 secs=0.00 | 11:2 89:0
+983 12 M=491 NONE all=0 proper=0 dead=983 leaves=0 secs=0.00 | orbit-sizes
+989 12 M=154 NONE all=0 proper=0 dead=989 leaves=0 secs=0.00 | orbit-sizes
+199 14 M=99 NONE all=0 proper=0 dead=199 leaves=0 secs=0.00 | orbit-sizes
+223 14 M=37 NONE all=0 proper=0 dead=223 leaves=0 secs=0.00 | orbit-sizes
+235 14 M=92 NONE all=0 proper=0 dead=235 leaves=0 secs=0.00 | orbit-sizes
+271 14 M=135 NONE all=0 proper=0 dead=271 leaves=0 secs=0.00 | orbit-sizes
+295 14 M=58 NONE all=0 proper=0 dead=295 leaves=0 secs=0.00 | orbit-sizes
+309 14 M=51 NONE all=0 proper=0 dead=309 leaves=0 secs=0.00 | orbit-sizes
+311 14 M=31 NONE all=0 proper=0 dead=311 leaves=0 secs=0.00 | orbit-sizes
+319 14 M=35 NONE all=0 proper=0 dead=319 leaves=97 secs=0.00 | 11:1 29:2 319:0
+327 14 M=9 NONE all=0 proper=0 dead=327 leaves=0 secs=0.01 | orbit-sizes
+345 14 M=22 NONE all=0 proper=0 dead=69 leaves=16756 secs=0.01 | 3:2 5:1 15:5 23:1 69:0
+367 14 M=61 NONE all=0 proper=0 dead=367 leaves=0 secs=0.00 | orbit-sizes
+383 14 M=191 NONE all=0 proper=0 dead=383 leaves=0 secs=0.00 | orbit-sizes
+391 14 M=88 NONE all=0 proper=0 dead=391 leaves=0 secs=0.00 | orbit-sizes
+403 14 M=20 NONE all=0 proper=0 dead=403 leaves=8544 secs=0.01 | 13:1 31:2 403:0
+407 14 M=45 NONE all=0 proper=0 dead=407 leaves=0 secs=0.00 | orbit-sizes
+415 14 M=82 NONE all=0 proper=0 dead=415 leaves=0 secs=0.00 | orbit-sizes
+423 14 M=69 NONE all=0 proper=0 dead=423 leaves=0 secs=0.00 | orbit-sizes
+429 14 M=30 NONE all=0 proper=0 dead=39 leaves=2326 secs=0.00 | 3:2 11:1 13:1 33:1 39:0
+437 14 M=33 NONE all=0 proper=0 dead=437 leaves=23233 secs=0.01 | 19:6 23:1 437:0
+439 14 M=73 NONE all=0 proper=0 dead=439 leaves=0 secs=0.00 | orbit-sizes
+479 14 M=239 NONE all=0 proper=0 dead=479 leaves=0 secs=0.00 | orbit-sizes
+501 14 M=83 NONE all=0 proper=0 dead=501 leaves=0 secs=0.00 | orbit-sizes
+503 14 M=251 NONE all=0 proper=0 dead=503 leaves=0 secs=0.00 | orbit-sizes
+515 14 M=204 NONE all=0 proper=0 dead=515 leaves=0 secs=0.00 | orbit-sizes
+517 14 M=230 NONE all=0 proper=0 dead=517 leaves=0 secs=0.00 | orbit-sizes
+527 14 M=40 NONE all=0 proper=0 dead=527 leaves=0 secs=0.00 | orbit-sizes
+597 14 M=99 NONE all=0 proper=0 dead=597 leaves=0 secs=0.00 | orbit-sizes
+607 14 M=101 NONE all=0 proper=0 dead=607 leaves=0 secs=0.00 | orbit-sizes
+611 14 M=276 NONE all=0 proper=0 dead=611 leaves=0 secs=0.00 | orbit-sizes
+647 14 M=323 NONE all=0 proper=0 dead=647 leaves=0 secs=0.00 | orbit-sizes
+655 14 M=130 NONE all=0 proper=0 dead=655 leaves=0 secs=0.00 | orbit-sizes
+667 14 M=77 NONE all=0 proper=0 dead=667 leaves=0 secs=0.00 | orbit-sizes
+669 14 M=37 NONE all=0 proper=0 dead=669 leaves=0 secs=0.00 | orbit-sizes
+695 14 M=138 NONE all=0 proper=0 dead=695 leaves=0 secs=0.00 | orbit-sizes
+697 14 M=20 NONE all=0 proper=0 dead=697 leaves=0 secs=0.01 | orbit-sizes
+705 14 M=46 NONE all=0 proper=0 dead=705 leaves=0 secs=0.00 | orbit-sizes
+713 14 M=55 NONE all=0 proper=0 dead=713 leaves=0 secs=0.00 | orbit-sizes
+719 14 M=359 NONE all=0 proper=0 dead=719 leaves=0 secs=0.00 | orbit-sizes
+727 14 M=121 NONE all=0 proper=0 dead=727 leaves=0 secs=0.00 | orbit-sizes
+767 14 M=174 NONE all=0 proper=0 dead=767 leaves=0 secs=0.00 | orbit-sizes
+779 14 M=30 NONE all=0 proper=0 dead=779 leaves=23233 secs=0.03 | 19:6 41:1 779:0
+799 14 M=184 NONE all=0 proper=0 dead=799 leaves=0 secs=0.00 | orbit-sizes
+813 14 M=135 NONE all=0 proper=0 dead=813 leaves=0 secs=0.00 | orbit-sizes
+835 14 M=332 NONE all=0 proper=0 dead=835 leaves=0 secs=0.00 | orbit-sizes
+839 14 M=419 NONE all=0 proper=0 dead=839 leaves=0 secs=0.00 | orbit-sizes
+851 14 M=99 NONE all=0 proper=0 dead=851 leaves=0 secs=0.00 | orbit-sizes
+885 14 M=58 NONE all=0 proper=0 dead=885 leaves=0 secs=0.00 | orbit-sizes
+887 14 M=443 NONE all=0 proper=0 dead=887 leaves=0 secs=0.00 | orbit-sizes
+893 14 M=69 NONE all=0 proper=0 dead=893 leaves=0 secs=0.00 | orbit-sizes
+897 14 M=66 NONE all=0 proper=0 dead=299 leaves=784 secs=0.00 | 3:2 13:1 23:1 39:2 69:1 299:0
+899 14 M=35 NONE all=0 proper=0 dead=899 leaves=8638 secs=0.02 | 29:3 31:3 899:0
+901 14 M=26 NONE all=0 proper=0 dead=901 leaves=3570550 secs=0.05 | 17:1 53:1 901:0
+933 14 M=31 NONE all=0 proper=0 dead=933 leaves=0 secs=0.01 | orbit-sizes
+943 14 M=220 NONE all=0 proper=0 dead=943 leaves=0 secs=0.00 | orbit-sizes
+983 14 M=491 NONE all=0 proper=0 dead=983 leaves=0 secs=0.00 | orbit-sizes
+995 14 M=396 NONE all=0 proper=0 dead=995 leaves=0 secs=0.00 | orbit-sizes
+236 15 M=29 NONE all=0 proper=0 dead=236 leaves=0 secs=0.00 | orbit-sizes
+239 15 M=119 NONE all=0 proper=0 dead=239 leaves=0 secs=0.00 | orbit-sizes
+251 15 M=25 NONE all=0 proper=0 dead=251 leaves=0 secs=0.00 | orbit-sizes
+253 15 M=55 NONE all=0 proper=0 dead=253 leaves=0 secs=0.00 | orbit-sizes
+262 15 M=65 NONE all=0 proper=0 dead=262 leaves=0 secs=0.00 | orbit-sizes
+299 15 M=11 NONE all=0 proper=0 dead=299 leaves=0 secs=0.01 | orbit-sizes
+311 15 M=155 NONE all=0 proper=0 dead=311 leaves=0 secs=0.00 | orbit-sizes
+323 15 M=72 NONE all=0 proper=0 dead=323 leaves=0 secs=0.00 | orbit-sizes
+358 15 M=89 NONE all=0 proper=0 dead=358 leaves=0 secs=0.00 | orbit-sizes
+359 15 M=179 NONE all=0 proper=0 dead=359 leaves=0 secs=0.00 | orbit-sizes
+362 15 M=15 NONE all=0 proper=0 dead=181 leaves=1007426 secs=0.03 | 2:1 181:0
+382 15 M=19 NONE all=0 proper=0 dead=382 leaves=0 secs=0.00 | orbit-sizes
+391 15 M=88 NONE all=0 proper=0 dead=391 leaves=0 secs=0.00 | orbit-sizes
+413 15 M=174 NONE all=0 proper=0 dead=413 leaves=0 secs=0.00 | orbit-sizes
+418 15 M=45 NONE all=0 proper=0 dead=418 leaves=0 secs=0.00 | orbit-sizes
+419 15 M=209 NONE all=0 proper=0 dead=419 leaves=0 secs=0.00 | orbit-sizes
+431 15 M=43 NONE all=0 proper=0 dead=431 leaves=0 secs=0.00 | orbit-sizes
+436 15 M=27 NONE all=0 proper=0 dead=436 leaves=0 secs=0.00 | orbit-sizes
+437 15 M=99 NONE all=0 proper=0 dead=437 leaves=0 secs=0.00 | orbit-sizes
+472 15 M=29 NONE all=0 proper=0 dead=472 leaves=0 secs=0.00 | orbit-sizes
+478 15 M=119 NONE all=0 proper=0 dead=478 leaves=0 secs=0.00 | orbit-sizes
+479 15 M=239 NONE all=0 proper=0 dead=479 leaves=0 secs=0.00 | orbit-sizes
+491 15 M=49 NONE all=0 proper=0 dead=491 leaves=0 secs=0.00 | orbit-sizes
+493 15 M=28 NONE all=0 proper=0 dead=493 leaves=148 secs=0.01 | 17:1 29:1 493:0
+497 15 M=30 TOOBIG all=0 proper=0 dead=0 leaves=1 secs=0.01 | 7:1 71:too-big(7284270084)
+502 15 M=25 NONE all=0 proper=0 dead=502 leaves=0 secs=0.00 | orbit-sizes
+506 15 M=55 NONE all=0 proper=0 dead=46 leaves=99 secs=0.00 | 2:1 11:5 22:14 23:1 46:0
+517 15 M=115 NONE all=0 proper=0 dead=517 leaves=0 secs=0.00 | orbit-sizes
+524 15 M=65 NONE all=0 proper=0 dead=524 leaves=0 secs=0.00 | orbit-sizes
+527 15 M=24 NONE all=0 proper=0 dead=527 leaves=122324582 secs=1.48 | 17:1 31:9 527:0
+541 15 M=135 NONE all=0 proper=0 dead=541 leaves=0 secs=0.00 | orbit-sizes
+551 15 M=126 NONE all=0 proper=0 dead=551 leaves=0 secs=0.00 | orbit-sizes
+599 15 M=299 NONE all=0 proper=0 dead=599 leaves=0 secs=0.00 | orbit-sizes
+611 15 M=23 NONE all=0 proper=0 dead=611 leaves=0 secs=0.01 | orbit-sizes
+622 15 M=155 NONE all=0 proper=0 dead=622 leaves=0 secs=0.00 | orbit-sizes
+629 15 M=36 NONE all=0 proper=0 dead=629 leaves=0 secs=0.00 | orbit-sizes
+646 15 M=72 NONE all=0 proper=0 dead=646 leaves=0 secs=0.00 | orbit-sizes
+649 15 M=145 NONE all=0 proper=0 dead=649 leaves=0 secs=0.00 | orbit-sizes
+659 15 M=329 NONE all=0 proper=0 dead=659 leaves=0 secs=0.00 | orbit-sizes
+707 15 M=75 NONE all=0 proper=0 dead=707 leaves=0 secs=0.00 | orbit-sizes
+713 15 M=33 NONE all=0 proper=0 dead=713 leaves=122324582 secs=1.31 | 23:1 31:9 713:0
+716 15 M=89 NONE all=0 proper=0 dead=716 leaves=0 secs=0.00 | orbit-sizes
+718 15 M=179 NONE all=0 proper=0 dead=718 leaves=0 secs=0.00 | orbit-sizes
+719 15 M=359 NONE all=0 proper=0 dead=719 leaves=0 secs=0.00 | orbit-sizes
+731 15 M=336 NONE all=0 proper=0 dead=731 leaves=0 secs=0.00 | orbit-sizes
+748 15 M=40 NONE all=0 proper=0 dead=68 leaves=36085 secs=0.02 | 2:1 4:2 11:5 17:1 22:14 34:1 44:43 68:0
+763 15 M=18 NONE all=0 proper=0 dead=763 leaves=0 secs=0.02 | orbit-sizes
+764 15 M=19 NONE all=0 proper=0 dead=764 leaves=0 secs=0.01 | orbit-sizes
+767 15 M=29 NONE all=0 proper=0 dead=767 leaves=0 secs=0.01 | orbit-sizes
+779 15 M=36 NONE all=0 proper=0 dead=779 leaves=18369164 secs=0.26 | 19:2 41:1 779:0
+782 15 M=88 NONE all=0 proper=0 dead=782 leaves=0 secs=0.00 | orbit-sizes
+799 15 M=184 NONE all=0 proper=0 dead=799 leaves=0 secs=0.00 | orbit-sizes
+808 15 M=25 NONE all=0 proper=0 dead=808 leaves=0 secs=0.01 | orbit-sizes
+826 15 M=174 NONE all=0 proper=0 dead=826 leaves=0 secs=0.00 | orbit-sizes
+829 15 M=9 NONE all=0 proper=0 dead=829 leaves=0 secs=0.02 | orbit-sizes
+836 15 M=45 NONE all=0 proper=0 dead=76 leaves=36602 secs=0.02 | 2:1 4:2 11:5 19:2 22:14 38:2 44:43 76:0
+838 15 M=209 NONE all=0 proper=0 dead=838 leaves=0 secs=0.00 | orbit-sizes
+839 15 M=419 NONE all=0 proper=0 dead=839 leaves=0 secs=0.00 | orbit-sizes
+851 15 M=198 NONE all=0 proper=0 dead=851 leaves=0 secs=0.00 | orbit-sizes
+862 15 M=43 NONE all=0 proper=0 dead=862 leaves=0 secs=0.00 | orbit-sizes
+869 15 M=195 NONE all=0 proper=0 dead=869 leaves=0 secs=0.00 | orbit-sizes
+872 15 M=27 NONE all=0 proper=0 dead=872 leaves=0 secs=0.01 | orbit-sizes
+874 15 M=99 NONE all=0 proper=0 dead=874 leaves=0 secs=0.00 | orbit-sizes
+893 15 M=207 NONE all=0 proper=0 dead=893 leaves=0 secs=0.00 | orbit-sizes
+899 15 M=42 NONE all=0 proper=0 dead=899 leaves=0 secs=0.01 | orbit-sizes
+901 15 M=104 NONE all=0 proper=0 dead=901 leaves=2 secs=0.00 | 17:1 53:1 901:0
+911 15 M=455 NONE all=0 proper=0 dead=911 leaves=0 secs=0.00 | orbit-sizes
+913 15 M=205 NONE all=0 proper=0 dead=913 leaves=0 secs=0.00 | orbit-sizes
+917 15 M=390 NONE all=0 proper=0 dead=917 leaves=0 secs=0.00 | orbit-sizes
+944 15 M=58 NONE all=0 proper=0 dead=944 leaves=0 secs=0.01 | orbit-sizes
+956 15 M=119 NONE all=0 proper=0 dead=956 leaves=0 secs=0.00 | orbit-sizes
+958 15 M=239 NONE all=0 proper=0 dead=958 leaves=0 secs=0.00 | orbit-sizes
+971 15 M=485 NONE all=0 proper=0 dead=971 leaves=0 secs=0.00 | orbit-sizes
+982 15 M=49 NONE all=0 proper=0 dead=982 leaves=0 secs=0.00 | orbit-sizes
+329 18 M=69 NONE all=0 proper=0 dead=329 leaves=0 secs=0.01 | orbit-sizes
+355 18 M=140 NONE all=0 proper=0 dead=355 leaves=0 secs=0.00 | orbit-sizes
+359 18 M=179 NONE all=0 proper=0 dead=359 leaves=0 secs=0.00 | orbit-sizes
+383 18 M=191 NONE all=0 proper=0 dead=383 leaves=0 secs=0.00 | orbit-sizes
+385 18 M=30 NONE all=0 proper=0 dead=55 leaves=5171 secs=0.02 | 5:1 7:2 11:3 35:3 55:0
+391 18 M=88 NONE all=0 proper=0 dead=391 leaves=0 secs=0.01 | orbit-sizes
+413 18 M=87 NONE all=0 proper=0 dead=413 leaves=0 secs=0.01 | orbit-sizes
+415 18 M=82 NONE all=0 proper=0 dead=415 leaves=0 secs=0.01 | orbit-sizes
+431 18 M=43 NONE all=0 proper=0 dead=431 leaves=0 secs=0.01 | orbit-sizes
+437 18 M=198 NONE all=0 proper=0 dead=437 leaves=0 secs=0.00 | orbit-sizes
+479 18 M=239 NONE all=0 proper=0 dead=479 leaves=0 secs=0.00 | orbit-sizes
+497 18 M=105 NONE all=0 proper=0 dead=497 leaves=0 secs=0.01 | orbit-sizes
+503 18 M=251 NONE all=0 proper=0 dead=503 leaves=0 secs=0.00 | orbit-sizes
+517 18 M=115 NONE all=0 proper=0 dead=517 leaves=0 secs=0.01 | orbit-sizes
+535 18 M=106 NONE all=0 proper=0 dead=535 leaves=0 secs=0.00 | orbit-sizes
+551 18 M=252 NONE all=0 proper=0 dead=551 leaves=0 secs=0.00 | orbit-sizes
+581 18 M=123 NONE all=0 proper=0 dead=581 leaves=0 secs=0.01 | orbit-sizes
+599 18 M=299 NONE all=0 proper=0 dead=599 leaves=0 secs=0.00 | orbit-sizes
+605 18 M=10 NONE all=0 proper=0 dead=605 leaves=0 secs=0.04 | orbit-sizes
+611 18 M=69 NONE all=0 proper=0 dead=611 leaves=0 secs=0.01 | orbit-sizes
+647 18 M=323 NONE all=0 proper=0 dead=647 leaves=0 secs=0.00 | orbit-sizes
+655 18 M=130 NONE all=0 proper=0 dead=655 leaves=0 secs=0.00 | orbit-sizes
+667 18 M=308 NONE all=0 proper=0 dead=667 leaves=0 secs=0.00 | orbit-sizes
+713 18 M=55 NONE all=0 proper=0 dead=713 leaves=0 secs=0.01 | orbit-sizes
+719 18 M=359 NONE all=0 proper=0 dead=719 leaves=0 secs=0.00 | orbit-sizes
+743 18 M=371 NONE all=0 proper=0 dead=743 leaves=0 secs=0.00 | orbit-sizes
+749 18 M=159 NONE all=0 proper=0 dead=749 leaves=0 secs=0.01 | orbit-sizes
+767 18 M=87 NONE all=0 proper=0 dead=767 leaves=0 secs=0.01 | orbit-sizes
+799 18 M=184 NONE all=0 proper=0 dead=799 leaves=0 secs=0.01 | orbit-sizes
+805 18 M=66 NONE all=0 proper=0 dead=161 leaves=5430 secs=0.02 | 5:1 7:2 23:3 35:4 115:1 161:0
+835 18 M=332 NONE all=0 proper=0 dead=835 leaves=0 secs=0.00 | orbit-sizes
+839 18 M=419 NONE all=0 proper=0 dead=839 leaves=0 secs=0.00 | orbit-sizes
+851 18 M=198 NONE all=0 proper=0 dead=851 leaves=0 secs=0.01 | orbit-sizes
+863 18 M=431 NONE all=0 proper=0 dead=863 leaves=0 secs=0.00 | orbit-sizes
+887 18 M=443 NONE all=0 proper=0 dead=887 leaves=0 secs=0.00 | orbit-sizes
+893 18 M=414 NONE all=0 proper=0 dead=893 leaves=0 secs=0.00 | orbit-sizes
+895 18 M=178 NONE all=0 proper=0 dead=895 leaves=0 secs=0.01 | orbit-sizes
+899 18 M=70 NONE all=0 proper=0 dead=899 leaves=0 secs=0.01 | orbit-sizes
+911 18 M=91 NONE all=0 proper=0 dead=911 leaves=0 secs=0.01 | orbit-sizes
+917 18 M=195 NONE all=0 proper=0 dead=917 leaves=0 secs=0.01 | orbit-sizes
+923 18 M=105 NONE all=0 proper=0 dead=923 leaves=0 secs=0.01 | orbit-sizes
+943 18 M=44 NONE all=0 proper=0 dead=943 leaves=0 secs=0.02 | orbit-sizes
+955 18 M=380 NONE all=0 proper=0 dead=955 leaves=0 secs=0.00 | orbit-sizes
+983 18 M=491 NONE all=0 proper=0 dead=983 leaves=0 secs=0.00 | orbit-sizes
+989 18 M=154 NONE all=0 proper=0 dead=989 leaves=0 secs=0.01 | orbit-sizes
