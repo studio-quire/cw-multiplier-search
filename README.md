@@ -18,7 +18,7 @@ checked, the CWs found (all improper, where any), and a suggested comment in the
   orbit sizes alone can't make a support of size s^2 with sum s; the rest were searched exhaustively.
 
 - **210 more cases** from Claude Sonnet 5.6's search (`results_lift.tsv`): no proper CW in any, and in 6 of them only
-  improper ones. 111 are confirmed by a check independent of that search; the others depend on it alone.
+  improper ones. 121 are confirmed by a check independent of that search; the others depend on it alone.
 
 No proper CW was found in any of them. Several hundred open cases remain beyond this search, mostly ones with more
 than 78 usable orbits or with too many candidates.
@@ -98,9 +98,9 @@ Checks on the 210 that are independent of `lift.cpp`, by Claude Opus 5.5 (30 Dec
   its count equals the trail's. As a positive control, on the 21 settled cases with proper CWs among `known.out`,
   every level with at most 30 orbits equals the trail.
 - `code/exact.py`, the search behind `results.tsv`, on the cases within its reach that the listing
-  doesn't settle: 3 so far, 14 more running (`checked_by_exact`), each with its candidate count matched by the DP
-  checks above (rows in `data/xcheck_exact_pp.jsonl` and `data/xcheck_mcf/`, rechecked as under Running it). All
-  agree.
+  doesn't settle: of the 18 it tried it finished 14, and agrees in all of them (`checked_by_exact`; the other 4
+  ran past an hour or needed a larger table). Each has its candidate count matched by the DP checks above (rows in
+  `data/xcheck_exact_pp.jsonl` and `data/xcheck_mcf/`, rechecked as under Running it).
 
 `results_lift.tsv` uses the same case key as `results.tsv`, CW(n, s) as in `cwm.json`; Sonnet's own files write
 CW(n, s^2).
